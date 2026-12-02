@@ -1,0 +1,23 @@
+{
+  "note": "Tăng lặp ảnh thật real=3, imgsz=640 và iterations=800 trên nền thu4 để cân bằng tỉ lệ ảnh thật và bắt tốt hơn xe, người ở xa.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.4,
+    "mosaic": 0.8
+  },
+  "offline": {},
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 10
+}
